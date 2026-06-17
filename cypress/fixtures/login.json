@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "email": "admin@biblioteca.com",
+    "senha": "admin123"
+  },
+  "usuario_invalido": {
+    "email": "invalido@teste.com",
+    "senha": "123"
+  }
+}
